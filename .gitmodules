@@ -1,0 +1,3 @@
+[submodule "child-module"]
+	path = child-module
+	url = ../child-repo
